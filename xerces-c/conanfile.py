@@ -45,7 +45,7 @@ class XercesCRecipe(ConanFile):
 			self.options.rm_safe("fPIC")
 
 	def source(self):
-		get(self, f"https://dlcdn.apache.org//xerces/c/3/sources/xerces-c-{self.version}.tar.xz", strip_root=True)
+		get(self, f"https://dlcdn.apache.org/xerces/c/3/sources/xerces-c-{self.version}.tar.xz", strip_root=True)
 		patch(self, patch_file="patches/libname.patch")
 
 	def validate(self):
